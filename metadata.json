@@ -1,0 +1,6 @@
+{
+  "name": "Gastos Offline",
+  "description": "Aplicación web offline para la gestión, control y presupuesto de gastos e ingresos personales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
